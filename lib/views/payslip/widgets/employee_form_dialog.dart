@@ -193,7 +193,7 @@ class _EmployeeFormDialogState extends State<EmployeeFormDialog> {
                         _field(
                           controller: _idNumber,
                           label: context.l10n.colIdNumber,
-                          hint: 'e.g. 9001015009087',
+                          hint: 'e.g. 8001015009087',
                           validator: (v) => v == null || v.trim().isEmpty
                               ? context.l10n.required
                               : null,

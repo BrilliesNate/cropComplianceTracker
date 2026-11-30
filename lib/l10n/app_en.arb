@@ -3516,5 +3516,296 @@
         "type": "String"
       }
     }
-  }
+  },
+  "commonDone": "Done",
+  "impTitle": "Import employees",
+  "impIntoFarm": "Into {farm}",
+  "@impIntoFarm": {
+    "placeholders": {
+      "farm": {
+        "type": "String"
+      }
+    }
+  },
+  "impFieldFullName": "Full name",
+  "impFieldFirstName": "First name",
+  "impFieldSurname": "Surname",
+  "impFieldIdNumber": "ID number",
+  "impFieldRate": "Hourly rate",
+  "impFieldJob": "Job description",
+  "impFieldType": "Employment type",
+  "impFieldStartDate": "Start date",
+  "impFieldBank": "Bank",
+  "impFieldHolder": "Account holder",
+  "impFieldAccountNo": "Account number",
+  "impFieldBranch": "Branch code",
+  "impFieldAccountType": "Account type",
+  "impOldXls": "This is an old .xls file. Open it in Excel, save it as .xlsx or .csv, then choose it again.",
+  "impCantRead": "This file couldn't be read. Save it as .xlsx or .csv and try again.",
+  "impNoRows": "No employees found in this file.",
+  "impErrNoName": "No name",
+  "impErrNoId": "No ID number",
+  "impWarnIdCheck": "ID number fails the SA ID check. Please check it.",
+  "impWarnIdLength": "ID number has {count} digits, not 13. Check it (fine if it's a passport number).",
+  "@impWarnIdLength": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impErrDuplicateId": "Same ID number as line {line}",
+  "@impErrDuplicateId": {
+    "placeholders": {
+      "line": {
+        "type": "int"
+      }
+    }
+  },
+  "impErrNoRate": "No hourly rate",
+  "impErrBadRate": "Hourly rate \"{value}\" isn't a number",
+  "@impErrBadRate": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "impErrZeroRate": "Hourly rate must be more than R0",
+  "impWarnHighRate": "Hourly rate is over R1 000. Is this a monthly salary?",
+  "impWarnType": "\"{value}\" isn't permanent or seasonal, so it's saved as permanent",
+  "@impWarnType": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "impWarnDate": "Start date \"{value}\" not understood, left blank",
+  "@impWarnDate": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "impWarnFutureDate": "Start date {value} is in the future, left blank",
+  "@impWarnFutureDate": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "impWarnAccount": "Account number isn't 6–16 digits. Left out of the bank file until fixed.",
+  "impWarnBranch": "Branch code isn't 6 digits. Left out of the bank file until fixed.",
+  "impWarnNoBranch": "No branch code and the bank isn't one we know. Left out of the bank file until added.",
+  "impWarnAccountType": "Account type \"{value}\" not understood, saved as savings",
+  "@impWarnAccountType": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "impProblemColumn": "Problem",
+  "impTemplateSheet": "Employees",
+  "impTemplateHelpSheet": "How to fill in",
+  "impTemplateColColumn": "Column",
+  "impTemplateColExample": "Example",
+  "impTemplateColNotes": "Notes",
+  "impHelpName": "Required. Full name, or use separate First name and Surname columns.",
+  "impHelpId": "Required. 13-digit SA ID number (or passport number). Used to match people already on the farm.",
+  "impHelpRate": "Required. Normal hourly rate in rand.",
+  "impHelpOptional": "Optional.",
+  "impHelpType": "Permanent or seasonal. Blank means permanent.",
+  "impHelpDate": "Optional. 2024-03-01 or 01/03/2024 (day first).",
+  "impHelpBank": "Optional. ABSA, Capitec, FNB, Nedbank, Standard Bank and others: the branch code fills in for these.",
+  "impHelpHolder": "Optional. Only if the account is in someone else's name.",
+  "impHelpBranch": "Optional for the banks above.",
+  "impHelpAccountType": "Savings, current or transmission. Blank means savings.",
+  "impExampleJob": "General worker",
+  "impTemplateFile": "Employee import template.xlsx",
+  "impRowsToFixFile": "Employees to fix.csv",
+  "impPickIntro": "Add all your employees in one go from a spreadsheet. Each farm is imported on its own: everyone in the file is added to this farm.",
+  "impPickVipTip": "From VIP or any other payroll system, export the employee list to Excel (.xlsx) or CSV.",
+  "impPickColumnsTip": "Column names don't have to match ours. You can match them on the next screen, or use our template.",
+  "impPickCheckTip": "Nothing is saved until you've seen every row. People already on this farm are matched by ID number and updated, not added twice.",
+  "impChooseFile": "Choose file",
+  "impDownloadTemplate": "Download template",
+  "impFileSummary": "{file} · {count, plural, =1{1 row} other{{count} rows}}",
+  "@impFileSummary": {
+    "placeholders": {
+      "file": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impNeedColumns": "Match at least a name column and an ID number column to continue (open \"Match columns\" above).",
+  "impNoProblems": "No problems found.",
+  "impColumnLetter": "Column {letter}",
+  "@impColumnLetter": {
+    "placeholders": {
+      "letter": {
+        "type": "String"
+      }
+    }
+  },
+  "impMatchColumns": "Match columns",
+  "impMatchedCount": "{matched} of {total} fields matched",
+  "@impMatchedCount": {
+    "placeholders": {
+      "matched": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impHeaderRow": "Column names are in:",
+  "impRowN": "Row {row}: {preview}",
+  "@impRowN": {
+    "placeholders": {
+      "row": {
+        "type": "int"
+      },
+      "preview": {
+        "type": "String"
+      }
+    }
+  },
+  "impNotInFile": "— not in file —",
+  "impDefaultRateLabel": "Some rows have no hourly rate. Use this rate for them (leave blank to skip those rows):",
+  "impExistingLabel": "{count, plural, =1{1 person is already on this farm (same ID number):} other{{count} people are already on this farm (same ID number):}}",
+  "@impExistingLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impUpdateThem": "Update their details",
+  "impSkipThem": "Skip them",
+  "impChipNew": "{count} new",
+  "@impChipNew": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impChipUpdate": "{count} to update",
+  "@impChipUpdate": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impChipWarn": "{count} with warnings",
+  "@impChipWarn": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impChipSkip": "{count} will be skipped",
+  "@impChipSkip": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impProblemsOnly": "Only problems",
+  "impUpdatesExisting": "Updates {name} (already on this farm)",
+  "@impUpdatesExisting": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "impSkippedExisting": "Already on this farm, skipped",
+  "impLine": "Line {line}",
+  "@impLine": {
+    "placeholders": {
+      "line": {
+        "type": "int"
+      }
+    }
+  },
+  "impImporting": "Saving {done} of {total}…",
+  "@impImporting": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "impDoneTitle": "{count, plural, =1{1 employee imported} other{{count} employees imported}}",
+  "@impDoneTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impDoneDetail": "{added} added, {updated} updated.",
+  "@impDoneDetail": {
+    "placeholders": {
+      "added": {
+        "type": "int"
+      },
+      "updated": {
+        "type": "int"
+      }
+    }
+  },
+  "impPartialFail": "{count} employees weren't saved because saving failed: {error}. Press \"Try the rest again\". Nobody is saved twice.",
+  "@impPartialFail": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "impSkippedNote": "{count, plural, =1{1 row was not imported.} other{{count} rows were not imported.}}",
+  "@impSkippedNote": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impFixHint": "Download the rows with problems, fix them using the Problem column, and import that file again.",
+  "impOtherFile": "Choose another file",
+  "impDownloadToFix": "Download {count} rows to fix",
+  "@impDownloadToFix": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impImportN": "{count, plural, =1{Import 1 employee} other{Import {count} employees}}",
+  "@impImportN": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "impTryRest": "Try the rest again"
 }

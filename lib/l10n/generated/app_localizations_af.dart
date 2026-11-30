@@ -5092,4 +5092,378 @@ class AppLocalizationsAf extends AppLocalizations {
   String tsExtraHolidayKnown(String date) {
     return '$date is reeds \'n openbare vakansiedag.';
   }
+
+  @override
+  String get commonDone => 'Klaar';
+
+  @override
+  String get impTitle => 'Voer werknemers in';
+
+  @override
+  String impIntoFarm(String farm) {
+    return 'Na $farm';
+  }
+
+  @override
+  String get impFieldFullName => 'Volle naam';
+
+  @override
+  String get impFieldFirstName => 'Voornaam';
+
+  @override
+  String get impFieldSurname => 'Van';
+
+  @override
+  String get impFieldIdNumber => 'ID-nommer';
+
+  @override
+  String get impFieldRate => 'Uurtarief';
+
+  @override
+  String get impFieldJob => 'Posbeskrywing';
+
+  @override
+  String get impFieldType => 'Diensverband';
+
+  @override
+  String get impFieldStartDate => 'Begindatum';
+
+  @override
+  String get impFieldBank => 'Bank';
+
+  @override
+  String get impFieldHolder => 'Rekeninghouer';
+
+  @override
+  String get impFieldAccountNo => 'Rekeningnommer';
+
+  @override
+  String get impFieldBranch => 'Takkode';
+
+  @override
+  String get impFieldAccountType => 'Rekeningtipe';
+
+  @override
+  String get impOldXls =>
+      'Dit is \'n ou .xls-lêer. Maak dit in Excel oop, stoor dit as .xlsx of .csv en kies dit weer.';
+
+  @override
+  String get impCantRead =>
+      'Hierdie lêer kon nie gelees word nie. Stoor dit as .xlsx of .csv en probeer weer.';
+
+  @override
+  String get impNoRows => 'Geen werknemers in hierdie lêer gevind nie.';
+
+  @override
+  String get impErrNoName => 'Geen naam nie';
+
+  @override
+  String get impErrNoId => 'Geen ID-nommer nie';
+
+  @override
+  String get impWarnIdCheck =>
+      'ID-nommer slaag nie die SA ID-toets nie. Gaan dit asseblief na.';
+
+  @override
+  String impWarnIdLength(int count) {
+    return 'ID-nommer het $count syfers, nie 13 nie. Gaan dit na (reg as dit \'n paspoortnommer is).';
+  }
+
+  @override
+  String impErrDuplicateId(int line) {
+    return 'Dieselfde ID-nommer as reël $line';
+  }
+
+  @override
+  String get impErrNoRate => 'Geen uurtarief nie';
+
+  @override
+  String impErrBadRate(String value) {
+    return 'Uurtarief \"$value\" is nie \'n getal nie';
+  }
+
+  @override
+  String get impErrZeroRate => 'Uurtarief moet meer as R0 wees';
+
+  @override
+  String get impWarnHighRate =>
+      'Uurtarief is meer as R1 000. Is dit \'n maandsalaris?';
+
+  @override
+  String impWarnType(String value) {
+    return '\"$value\" is nie permanent of seisoen nie, dus word dit as permanent gestoor';
+  }
+
+  @override
+  String impWarnDate(String value) {
+    return 'Begindatum \"$value\" nie verstaan nie, oopgelaat';
+  }
+
+  @override
+  String impWarnFutureDate(String value) {
+    return 'Begindatum $value is in die toekoms, oopgelaat';
+  }
+
+  @override
+  String get impWarnAccount =>
+      'Rekeningnommer is nie 6–16 syfers nie. Uit die banklêer gelaat totdat dit reggestel is.';
+
+  @override
+  String get impWarnBranch =>
+      'Takkode is nie 6 syfers nie. Uit die banklêer gelaat totdat dit reggestel is.';
+
+  @override
+  String get impWarnNoBranch =>
+      'Geen takkode nie en die bank is nie een wat ons ken nie. Uit die banklêer gelaat totdat dit bygevoeg is.';
+
+  @override
+  String impWarnAccountType(String value) {
+    return 'Rekeningtipe \"$value\" nie verstaan nie, as spaar gestoor';
+  }
+
+  @override
+  String get impProblemColumn => 'Probleem';
+
+  @override
+  String get impTemplateSheet => 'Werknemers';
+
+  @override
+  String get impTemplateHelpSheet => 'Hoe om in te vul';
+
+  @override
+  String get impTemplateColColumn => 'Kolom';
+
+  @override
+  String get impTemplateColExample => 'Voorbeeld';
+
+  @override
+  String get impTemplateColNotes => 'Notas';
+
+  @override
+  String get impHelpName =>
+      'Verpligtend. Volle naam, of gebruik aparte Voornaam- en Van-kolomme.';
+
+  @override
+  String get impHelpId =>
+      'Verpligtend. 13-syfer SA ID-nommer (of paspoortnommer). Word gebruik om mense wat reeds op die plaas is te herken.';
+
+  @override
+  String get impHelpRate => 'Verpligtend. Normale uurtarief in rand.';
+
+  @override
+  String get impHelpOptional => 'Opsioneel.';
+
+  @override
+  String get impHelpType => 'Permanent of seisoen. Leeg beteken permanent.';
+
+  @override
+  String get impHelpDate => 'Opsioneel. 2024-03-01 of 01/03/2024 (dag eerste).';
+
+  @override
+  String get impHelpBank =>
+      'Opsioneel. ABSA, Capitec, FNB, Nedbank, Standard Bank en ander: die takkode word vir hulle ingevul.';
+
+  @override
+  String get impHelpHolder =>
+      'Opsioneel. Net as die rekening op iemand anders se naam is.';
+
+  @override
+  String get impHelpBranch => 'Opsioneel vir die banke hierbo.';
+
+  @override
+  String get impHelpAccountType =>
+      'Spaar, tjek of transmissie. Leeg beteken spaar.';
+
+  @override
+  String get impExampleJob => 'Algemene werker';
+
+  @override
+  String get impTemplateFile => 'Werknemer-invoer sjabloon.xlsx';
+
+  @override
+  String get impRowsToFixFile => 'Werknemers om reg te stel.csv';
+
+  @override
+  String get impPickIntro =>
+      'Voeg al jou werknemers in een slag by vanaf \'n sigblad. Elke plaas word apart ingevoer: almal in die lêer word by hierdie plaas gevoeg.';
+
+  @override
+  String get impPickVipTip =>
+      'Voer die werknemerlys vanuit VIP of enige ander salarisstelsel uit na Excel (.xlsx) of CSV.';
+
+  @override
+  String get impPickColumnsTip =>
+      'Kolomname hoef nie by ons s\'n te pas nie. Jy kan hulle op die volgende skerm koppel, of ons sjabloon gebruik.';
+
+  @override
+  String get impPickCheckTip =>
+      'Niks word gestoor voordat jy elke ry gesien het nie. Mense wat reeds op hierdie plaas is, word volgens ID-nommer herken en bygewerk, nie twee keer bygevoeg nie.';
+
+  @override
+  String get impChooseFile => 'Kies lêer';
+
+  @override
+  String get impDownloadTemplate => 'Laai sjabloon af';
+
+  @override
+  String impFileSummary(String file, int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count rye',
+      one: '1 ry',
+    );
+    return '$file · $_temp0';
+  }
+
+  @override
+  String get impNeedColumns =>
+      'Koppel ten minste \'n naamkolom en \'n ID-nommerkolom om voort te gaan (maak \"Koppel kolomme\" hierbo oop).';
+
+  @override
+  String get impNoProblems => 'Geen probleme gevind nie.';
+
+  @override
+  String impColumnLetter(String letter) {
+    return 'Kolom $letter';
+  }
+
+  @override
+  String get impMatchColumns => 'Koppel kolomme';
+
+  @override
+  String impMatchedCount(int matched, int total) {
+    return '$matched van $total velde gekoppel';
+  }
+
+  @override
+  String get impHeaderRow => 'Kolomname is in:';
+
+  @override
+  String impRowN(int row, String preview) {
+    return 'Ry $row: $preview';
+  }
+
+  @override
+  String get impNotInFile => '— nie in lêer nie —';
+
+  @override
+  String get impDefaultRateLabel =>
+      'Sommige rye het geen uurtarief nie. Gebruik hierdie tarief vir hulle (laat leeg om daardie rye oor te slaan):';
+
+  @override
+  String impExistingLabel(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count mense is reeds op hierdie plaas (dieselfde ID-nommer):',
+      one: '1 persoon is reeds op hierdie plaas (dieselfde ID-nommer):',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get impUpdateThem => 'Werk hul besonderhede by';
+
+  @override
+  String get impSkipThem => 'Slaan hulle oor';
+
+  @override
+  String impChipNew(int count) {
+    return '$count nuut';
+  }
+
+  @override
+  String impChipUpdate(int count) {
+    return '$count om by te werk';
+  }
+
+  @override
+  String impChipWarn(int count) {
+    return '$count met waarskuwings';
+  }
+
+  @override
+  String impChipSkip(int count) {
+    return '$count word oorgeslaan';
+  }
+
+  @override
+  String get impProblemsOnly => 'Net probleme';
+
+  @override
+  String impUpdatesExisting(String name) {
+    return 'Werk $name by (reeds op hierdie plaas)';
+  }
+
+  @override
+  String get impSkippedExisting => 'Reeds op hierdie plaas, oorgeslaan';
+
+  @override
+  String impLine(int line) {
+    return 'Reël $line';
+  }
+
+  @override
+  String impImporting(int done, int total) {
+    return 'Stoor $done van $total…';
+  }
+
+  @override
+  String impDoneTitle(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count werknemers ingevoer',
+      one: '1 werknemer ingevoer',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String impDoneDetail(int added, int updated) {
+    return '$added bygevoeg, $updated bygewerk.';
+  }
+
+  @override
+  String impPartialFail(int count, String error) {
+    return '$count werknemers is nie gestoor nie omdat stoor misluk het: $error. Druk \"Probeer die res weer\". Niemand word twee keer gestoor nie.';
+  }
+
+  @override
+  String impSkippedNote(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count rye is nie ingevoer nie.',
+      one: '1 ry is nie ingevoer nie.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get impFixHint =>
+      'Laai die rye met probleme af, stel hulle reg met behulp van die Probleem-kolom, en voer daardie lêer weer in.';
+
+  @override
+  String get impOtherFile => 'Kies \'n ander lêer';
+
+  @override
+  String impDownloadToFix(int count) {
+    return 'Laai $count rye af om reg te stel';
+  }
+
+  @override
+  String impImportN(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Voer $count werknemers in',
+      one: 'Voer 1 werknemer in',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get impTryRest => 'Probeer die res weer';
 }

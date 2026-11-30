@@ -242,6 +242,54 @@ class PayslipProvider with ChangeNotifier {
     }
   }
 
+  /// Saves many employees at once (bulk import): new ones (empty id) are
+  /// created, ones with an id are updated. Written in batches of 400 so a
+  /// 700-person farm takes two round trips, not 700. [onProgress] gets the
+  /// number written so far. Returns how many were saved; if a batch fails the
+  /// error is in [error] and the earlier batches stay saved.
+  Future<int> importEmployees(List<EmployeeModel> employees,
+      {void Function(int done)? onProgress}) async {
+    const chunk = 400;
+    var done = 0;
+    _error = null;
+    final now = Timestamp.fromDate(DateTime.now());
+    try {
+      for (var i = 0; i < employees.length; i += chunk) {
+        final part = employees.sublist(
+            i, i + chunk > employees.length ? employees.length : i + chunk);
+        final batch = _db.batch();
+        final saved = <EmployeeModel>[];
+        for (final e in part) {
+          final isNew = e.id.isEmpty;
+          final id = isNew ? _uuid.v4() : e.id;
+          final data = e.toMap();
+          if (isNew) data['createdAt'] = now;
+          data['updatedAt'] = now;
+          batch.set(_db.collection('employees').doc(id), data,
+              SetOptions(merge: true));
+          saved.add(EmployeeModel.fromMap(data, id));
+        }
+        await commitWrite(batch.commit(),
+            label: 'employee import'); // l10n-ignore: log label
+        for (final s in saved) {
+          final idx = _employees.indexWhere((e) => e.id == s.id);
+          if (idx == -1) {
+            _employees.add(s);
+          } else {
+            _employees[idx] = s;
+          }
+        }
+        done += part.length;
+        onProgress?.call(done);
+      }
+    } catch (e) {
+      _error = e.toString();
+    }
+    _employees.sort((a, b) => a.name.compareTo(b.name));
+    notifyListeners();
+    return done;
+  }
+
   /// Points [payslipIds] at [employeeId] — repairs payslips whose employee
   /// record was removed or never linked. Only the link changes; the
   /// payslip's name/amount snapshot is kept as issued.

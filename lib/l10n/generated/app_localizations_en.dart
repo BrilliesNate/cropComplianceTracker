@@ -5058,4 +5058,378 @@ class AppLocalizationsEn extends AppLocalizations {
   String tsExtraHolidayKnown(String date) {
     return '$date is already a public holiday.';
   }
+
+  @override
+  String get commonDone => 'Done';
+
+  @override
+  String get impTitle => 'Import employees';
+
+  @override
+  String impIntoFarm(String farm) {
+    return 'Into $farm';
+  }
+
+  @override
+  String get impFieldFullName => 'Full name';
+
+  @override
+  String get impFieldFirstName => 'First name';
+
+  @override
+  String get impFieldSurname => 'Surname';
+
+  @override
+  String get impFieldIdNumber => 'ID number';
+
+  @override
+  String get impFieldRate => 'Hourly rate';
+
+  @override
+  String get impFieldJob => 'Job description';
+
+  @override
+  String get impFieldType => 'Employment type';
+
+  @override
+  String get impFieldStartDate => 'Start date';
+
+  @override
+  String get impFieldBank => 'Bank';
+
+  @override
+  String get impFieldHolder => 'Account holder';
+
+  @override
+  String get impFieldAccountNo => 'Account number';
+
+  @override
+  String get impFieldBranch => 'Branch code';
+
+  @override
+  String get impFieldAccountType => 'Account type';
+
+  @override
+  String get impOldXls =>
+      'This is an old .xls file. Open it in Excel, save it as .xlsx or .csv, then choose it again.';
+
+  @override
+  String get impCantRead =>
+      'This file couldn\'t be read. Save it as .xlsx or .csv and try again.';
+
+  @override
+  String get impNoRows => 'No employees found in this file.';
+
+  @override
+  String get impErrNoName => 'No name';
+
+  @override
+  String get impErrNoId => 'No ID number';
+
+  @override
+  String get impWarnIdCheck =>
+      'ID number fails the SA ID check. Please check it.';
+
+  @override
+  String impWarnIdLength(int count) {
+    return 'ID number has $count digits, not 13. Check it (fine if it\'s a passport number).';
+  }
+
+  @override
+  String impErrDuplicateId(int line) {
+    return 'Same ID number as line $line';
+  }
+
+  @override
+  String get impErrNoRate => 'No hourly rate';
+
+  @override
+  String impErrBadRate(String value) {
+    return 'Hourly rate \"$value\" isn\'t a number';
+  }
+
+  @override
+  String get impErrZeroRate => 'Hourly rate must be more than R0';
+
+  @override
+  String get impWarnHighRate =>
+      'Hourly rate is over R1 000. Is this a monthly salary?';
+
+  @override
+  String impWarnType(String value) {
+    return '\"$value\" isn\'t permanent or seasonal, so it\'s saved as permanent';
+  }
+
+  @override
+  String impWarnDate(String value) {
+    return 'Start date \"$value\" not understood, left blank';
+  }
+
+  @override
+  String impWarnFutureDate(String value) {
+    return 'Start date $value is in the future, left blank';
+  }
+
+  @override
+  String get impWarnAccount =>
+      'Account number isn\'t 6–16 digits. Left out of the bank file until fixed.';
+
+  @override
+  String get impWarnBranch =>
+      'Branch code isn\'t 6 digits. Left out of the bank file until fixed.';
+
+  @override
+  String get impWarnNoBranch =>
+      'No branch code and the bank isn\'t one we know. Left out of the bank file until added.';
+
+  @override
+  String impWarnAccountType(String value) {
+    return 'Account type \"$value\" not understood, saved as savings';
+  }
+
+  @override
+  String get impProblemColumn => 'Problem';
+
+  @override
+  String get impTemplateSheet => 'Employees';
+
+  @override
+  String get impTemplateHelpSheet => 'How to fill in';
+
+  @override
+  String get impTemplateColColumn => 'Column';
+
+  @override
+  String get impTemplateColExample => 'Example';
+
+  @override
+  String get impTemplateColNotes => 'Notes';
+
+  @override
+  String get impHelpName =>
+      'Required. Full name, or use separate First name and Surname columns.';
+
+  @override
+  String get impHelpId =>
+      'Required. 13-digit SA ID number (or passport number). Used to match people already on the farm.';
+
+  @override
+  String get impHelpRate => 'Required. Normal hourly rate in rand.';
+
+  @override
+  String get impHelpOptional => 'Optional.';
+
+  @override
+  String get impHelpType => 'Permanent or seasonal. Blank means permanent.';
+
+  @override
+  String get impHelpDate => 'Optional. 2024-03-01 or 01/03/2024 (day first).';
+
+  @override
+  String get impHelpBank =>
+      'Optional. ABSA, Capitec, FNB, Nedbank, Standard Bank and others: the branch code fills in for these.';
+
+  @override
+  String get impHelpHolder =>
+      'Optional. Only if the account is in someone else\'s name.';
+
+  @override
+  String get impHelpBranch => 'Optional for the banks above.';
+
+  @override
+  String get impHelpAccountType =>
+      'Savings, current or transmission. Blank means savings.';
+
+  @override
+  String get impExampleJob => 'General worker';
+
+  @override
+  String get impTemplateFile => 'Employee import template.xlsx';
+
+  @override
+  String get impRowsToFixFile => 'Employees to fix.csv';
+
+  @override
+  String get impPickIntro =>
+      'Add all your employees in one go from a spreadsheet. Each farm is imported on its own: everyone in the file is added to this farm.';
+
+  @override
+  String get impPickVipTip =>
+      'From VIP or any other payroll system, export the employee list to Excel (.xlsx) or CSV.';
+
+  @override
+  String get impPickColumnsTip =>
+      'Column names don\'t have to match ours. You can match them on the next screen, or use our template.';
+
+  @override
+  String get impPickCheckTip =>
+      'Nothing is saved until you\'ve seen every row. People already on this farm are matched by ID number and updated, not added twice.';
+
+  @override
+  String get impChooseFile => 'Choose file';
+
+  @override
+  String get impDownloadTemplate => 'Download template';
+
+  @override
+  String impFileSummary(String file, int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count rows',
+      one: '1 row',
+    );
+    return '$file · $_temp0';
+  }
+
+  @override
+  String get impNeedColumns =>
+      'Match at least a name column and an ID number column to continue (open \"Match columns\" above).';
+
+  @override
+  String get impNoProblems => 'No problems found.';
+
+  @override
+  String impColumnLetter(String letter) {
+    return 'Column $letter';
+  }
+
+  @override
+  String get impMatchColumns => 'Match columns';
+
+  @override
+  String impMatchedCount(int matched, int total) {
+    return '$matched of $total fields matched';
+  }
+
+  @override
+  String get impHeaderRow => 'Column names are in:';
+
+  @override
+  String impRowN(int row, String preview) {
+    return 'Row $row: $preview';
+  }
+
+  @override
+  String get impNotInFile => '— not in file —';
+
+  @override
+  String get impDefaultRateLabel =>
+      'Some rows have no hourly rate. Use this rate for them (leave blank to skip those rows):';
+
+  @override
+  String impExistingLabel(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count people are already on this farm (same ID number):',
+      one: '1 person is already on this farm (same ID number):',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get impUpdateThem => 'Update their details';
+
+  @override
+  String get impSkipThem => 'Skip them';
+
+  @override
+  String impChipNew(int count) {
+    return '$count new';
+  }
+
+  @override
+  String impChipUpdate(int count) {
+    return '$count to update';
+  }
+
+  @override
+  String impChipWarn(int count) {
+    return '$count with warnings';
+  }
+
+  @override
+  String impChipSkip(int count) {
+    return '$count will be skipped';
+  }
+
+  @override
+  String get impProblemsOnly => 'Only problems';
+
+  @override
+  String impUpdatesExisting(String name) {
+    return 'Updates $name (already on this farm)';
+  }
+
+  @override
+  String get impSkippedExisting => 'Already on this farm, skipped';
+
+  @override
+  String impLine(int line) {
+    return 'Line $line';
+  }
+
+  @override
+  String impImporting(int done, int total) {
+    return 'Saving $done of $total…';
+  }
+
+  @override
+  String impDoneTitle(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count employees imported',
+      one: '1 employee imported',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String impDoneDetail(int added, int updated) {
+    return '$added added, $updated updated.';
+  }
+
+  @override
+  String impPartialFail(int count, String error) {
+    return '$count employees weren\'t saved because saving failed: $error. Press \"Try the rest again\". Nobody is saved twice.';
+  }
+
+  @override
+  String impSkippedNote(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count rows were not imported.',
+      one: '1 row was not imported.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get impFixHint =>
+      'Download the rows with problems, fix them using the Problem column, and import that file again.';
+
+  @override
+  String get impOtherFile => 'Choose another file';
+
+  @override
+  String impDownloadToFix(int count) {
+    return 'Download $count rows to fix';
+  }
+
+  @override
+  String impImportN(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Import $count employees',
+      one: 'Import 1 employee',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get impTryRest => 'Try the rest again';
 }

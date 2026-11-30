@@ -7,6 +7,7 @@ import 'package:cropCompliance/providers/auth_provider.dart';
 import 'package:cropCompliance/providers/payslip_provider.dart';
 import 'package:cropCompliance/views/payslip/utils/payslip_pdf_builder.dart';
 import 'package:cropCompliance/views/payslip/widgets/employee_form_dialog.dart';
+import 'package:cropCompliance/views/payslip/widgets/employee_import_dialog.dart';
 import 'package:cropCompliance/views/shared/app_scaffold_wrapper.dart';
 import 'package:cropCompliance/views/payslip/utils/leave_check.dart';
 import 'package:cropCompliance/views/payslip/widgets/leave_shortfall_dialog.dart';
@@ -803,6 +804,17 @@ class _PayslipManagerScreenState extends State<PayslipManagerScreen> {
         },
       ),
     );
+  }
+
+  Future<void> _showImportDialog() async {
+    if (_selectedCompany == null) return;
+    final prov = Provider.of<PayslipProvider>(context, listen: false);
+    final saved = await EmployeeImportDialog.show(context,
+        companyId: _selectedCompany!.id,
+        companyName: _selectedCompany!.name,
+        provider: prov);
+    if (!mounted || saved == null || saved == 0) return;
+    _rebuildRows(prov);
   }
 
   Future<void> _removeEmployee(_EmployeeRow row) async {
@@ -1717,6 +1729,8 @@ class _PayslipManagerScreenState extends State<PayslipManagerScreen> {
                       })),
               _barBtn(Icons.person_add_outlined, context.l10n.employeeAdd,
                   onTap: _showEmployeeDialog),
+              _barBtn(Icons.group_add_outlined, context.l10n.impTitle,
+                  onTap: _showImportDialog),
               _barBtn(Icons.event_note_outlined, context.l10n.leaveRecords,
                   onTap: () => Navigator.of(context).pushNamed(
                       RouteConstants.leaveManagement,
@@ -2490,11 +2504,18 @@ class _PayslipManagerScreenState extends State<PayslipManagerScreen> {
       const SizedBox(height: 12),
       Text(msg, style: TextStyle(color: Colors.grey[400], fontSize: 14)),
       const SizedBox(height: 16),
-      OutlinedButton.icon(
-        onPressed: _showEmployeeDialog,
-        icon: const Icon(Icons.person_add_outlined, size: 16),
-        label: Text(context.l10n.addFirstEmployee),
-      ),
+      Wrap(spacing: 10, runSpacing: 10, alignment: WrapAlignment.center, children: [
+        OutlinedButton.icon(
+          onPressed: _showEmployeeDialog,
+          icon: const Icon(Icons.person_add_outlined, size: 16),
+          label: Text(context.l10n.addFirstEmployee),
+        ),
+        FilledButton.icon(
+          onPressed: _showImportDialog,
+          icon: const Icon(Icons.group_add_outlined, size: 16),
+          label: Text(context.l10n.impTitle),
+        ),
+      ]),
     ]),
   );
 }

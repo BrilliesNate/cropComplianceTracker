@@ -90,7 +90,7 @@ class PayslipBulkExport {
       DoubleCellValue(_round(net)),
     ]);
 
-    final bytes = excel.save();
+    final bytes = excel.encode();
     if (bytes == null) return;
     final period = payslips.isEmpty
         ? _monthStamp.format(DateTime.now())

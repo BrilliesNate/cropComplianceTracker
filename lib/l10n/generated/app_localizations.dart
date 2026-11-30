@@ -8115,6 +8115,552 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'{date} is already a public holiday.'**
   String tsExtraHolidayKnown(String date);
+
+  /// No description provided for @commonDone.
+  ///
+  /// In en, this message translates to:
+  /// **'Done'**
+  String get commonDone;
+
+  /// No description provided for @impTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Import employees'**
+  String get impTitle;
+
+  /// No description provided for @impIntoFarm.
+  ///
+  /// In en, this message translates to:
+  /// **'Into {farm}'**
+  String impIntoFarm(String farm);
+
+  /// No description provided for @impFieldFullName.
+  ///
+  /// In en, this message translates to:
+  /// **'Full name'**
+  String get impFieldFullName;
+
+  /// No description provided for @impFieldFirstName.
+  ///
+  /// In en, this message translates to:
+  /// **'First name'**
+  String get impFieldFirstName;
+
+  /// No description provided for @impFieldSurname.
+  ///
+  /// In en, this message translates to:
+  /// **'Surname'**
+  String get impFieldSurname;
+
+  /// No description provided for @impFieldIdNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'ID number'**
+  String get impFieldIdNumber;
+
+  /// No description provided for @impFieldRate.
+  ///
+  /// In en, this message translates to:
+  /// **'Hourly rate'**
+  String get impFieldRate;
+
+  /// No description provided for @impFieldJob.
+  ///
+  /// In en, this message translates to:
+  /// **'Job description'**
+  String get impFieldJob;
+
+  /// No description provided for @impFieldType.
+  ///
+  /// In en, this message translates to:
+  /// **'Employment type'**
+  String get impFieldType;
+
+  /// No description provided for @impFieldStartDate.
+  ///
+  /// In en, this message translates to:
+  /// **'Start date'**
+  String get impFieldStartDate;
+
+  /// No description provided for @impFieldBank.
+  ///
+  /// In en, this message translates to:
+  /// **'Bank'**
+  String get impFieldBank;
+
+  /// No description provided for @impFieldHolder.
+  ///
+  /// In en, this message translates to:
+  /// **'Account holder'**
+  String get impFieldHolder;
+
+  /// No description provided for @impFieldAccountNo.
+  ///
+  /// In en, this message translates to:
+  /// **'Account number'**
+  String get impFieldAccountNo;
+
+  /// No description provided for @impFieldBranch.
+  ///
+  /// In en, this message translates to:
+  /// **'Branch code'**
+  String get impFieldBranch;
+
+  /// No description provided for @impFieldAccountType.
+  ///
+  /// In en, this message translates to:
+  /// **'Account type'**
+  String get impFieldAccountType;
+
+  /// No description provided for @impOldXls.
+  ///
+  /// In en, this message translates to:
+  /// **'This is an old .xls file. Open it in Excel, save it as .xlsx or .csv, then choose it again.'**
+  String get impOldXls;
+
+  /// No description provided for @impCantRead.
+  ///
+  /// In en, this message translates to:
+  /// **'This file couldn\'t be read. Save it as .xlsx or .csv and try again.'**
+  String get impCantRead;
+
+  /// No description provided for @impNoRows.
+  ///
+  /// In en, this message translates to:
+  /// **'No employees found in this file.'**
+  String get impNoRows;
+
+  /// No description provided for @impErrNoName.
+  ///
+  /// In en, this message translates to:
+  /// **'No name'**
+  String get impErrNoName;
+
+  /// No description provided for @impErrNoId.
+  ///
+  /// In en, this message translates to:
+  /// **'No ID number'**
+  String get impErrNoId;
+
+  /// No description provided for @impWarnIdCheck.
+  ///
+  /// In en, this message translates to:
+  /// **'ID number fails the SA ID check. Please check it.'**
+  String get impWarnIdCheck;
+
+  /// No description provided for @impWarnIdLength.
+  ///
+  /// In en, this message translates to:
+  /// **'ID number has {count} digits, not 13. Check it (fine if it\'s a passport number).'**
+  String impWarnIdLength(int count);
+
+  /// No description provided for @impErrDuplicateId.
+  ///
+  /// In en, this message translates to:
+  /// **'Same ID number as line {line}'**
+  String impErrDuplicateId(int line);
+
+  /// No description provided for @impErrNoRate.
+  ///
+  /// In en, this message translates to:
+  /// **'No hourly rate'**
+  String get impErrNoRate;
+
+  /// No description provided for @impErrBadRate.
+  ///
+  /// In en, this message translates to:
+  /// **'Hourly rate \"{value}\" isn\'t a number'**
+  String impErrBadRate(String value);
+
+  /// No description provided for @impErrZeroRate.
+  ///
+  /// In en, this message translates to:
+  /// **'Hourly rate must be more than R0'**
+  String get impErrZeroRate;
+
+  /// No description provided for @impWarnHighRate.
+  ///
+  /// In en, this message translates to:
+  /// **'Hourly rate is over R1 000. Is this a monthly salary?'**
+  String get impWarnHighRate;
+
+  /// No description provided for @impWarnType.
+  ///
+  /// In en, this message translates to:
+  /// **'\"{value}\" isn\'t permanent or seasonal, so it\'s saved as permanent'**
+  String impWarnType(String value);
+
+  /// No description provided for @impWarnDate.
+  ///
+  /// In en, this message translates to:
+  /// **'Start date \"{value}\" not understood, left blank'**
+  String impWarnDate(String value);
+
+  /// No description provided for @impWarnFutureDate.
+  ///
+  /// In en, this message translates to:
+  /// **'Start date {value} is in the future, left blank'**
+  String impWarnFutureDate(String value);
+
+  /// No description provided for @impWarnAccount.
+  ///
+  /// In en, this message translates to:
+  /// **'Account number isn\'t 6–16 digits. Left out of the bank file until fixed.'**
+  String get impWarnAccount;
+
+  /// No description provided for @impWarnBranch.
+  ///
+  /// In en, this message translates to:
+  /// **'Branch code isn\'t 6 digits. Left out of the bank file until fixed.'**
+  String get impWarnBranch;
+
+  /// No description provided for @impWarnNoBranch.
+  ///
+  /// In en, this message translates to:
+  /// **'No branch code and the bank isn\'t one we know. Left out of the bank file until added.'**
+  String get impWarnNoBranch;
+
+  /// No description provided for @impWarnAccountType.
+  ///
+  /// In en, this message translates to:
+  /// **'Account type \"{value}\" not understood, saved as savings'**
+  String impWarnAccountType(String value);
+
+  /// No description provided for @impProblemColumn.
+  ///
+  /// In en, this message translates to:
+  /// **'Problem'**
+  String get impProblemColumn;
+
+  /// No description provided for @impTemplateSheet.
+  ///
+  /// In en, this message translates to:
+  /// **'Employees'**
+  String get impTemplateSheet;
+
+  /// No description provided for @impTemplateHelpSheet.
+  ///
+  /// In en, this message translates to:
+  /// **'How to fill in'**
+  String get impTemplateHelpSheet;
+
+  /// No description provided for @impTemplateColColumn.
+  ///
+  /// In en, this message translates to:
+  /// **'Column'**
+  String get impTemplateColColumn;
+
+  /// No description provided for @impTemplateColExample.
+  ///
+  /// In en, this message translates to:
+  /// **'Example'**
+  String get impTemplateColExample;
+
+  /// No description provided for @impTemplateColNotes.
+  ///
+  /// In en, this message translates to:
+  /// **'Notes'**
+  String get impTemplateColNotes;
+
+  /// No description provided for @impHelpName.
+  ///
+  /// In en, this message translates to:
+  /// **'Required. Full name, or use separate First name and Surname columns.'**
+  String get impHelpName;
+
+  /// No description provided for @impHelpId.
+  ///
+  /// In en, this message translates to:
+  /// **'Required. 13-digit SA ID number (or passport number). Used to match people already on the farm.'**
+  String get impHelpId;
+
+  /// No description provided for @impHelpRate.
+  ///
+  /// In en, this message translates to:
+  /// **'Required. Normal hourly rate in rand.'**
+  String get impHelpRate;
+
+  /// No description provided for @impHelpOptional.
+  ///
+  /// In en, this message translates to:
+  /// **'Optional.'**
+  String get impHelpOptional;
+
+  /// No description provided for @impHelpType.
+  ///
+  /// In en, this message translates to:
+  /// **'Permanent or seasonal. Blank means permanent.'**
+  String get impHelpType;
+
+  /// No description provided for @impHelpDate.
+  ///
+  /// In en, this message translates to:
+  /// **'Optional. 2024-03-01 or 01/03/2024 (day first).'**
+  String get impHelpDate;
+
+  /// No description provided for @impHelpBank.
+  ///
+  /// In en, this message translates to:
+  /// **'Optional. ABSA, Capitec, FNB, Nedbank, Standard Bank and others: the branch code fills in for these.'**
+  String get impHelpBank;
+
+  /// No description provided for @impHelpHolder.
+  ///
+  /// In en, this message translates to:
+  /// **'Optional. Only if the account is in someone else\'s name.'**
+  String get impHelpHolder;
+
+  /// No description provided for @impHelpBranch.
+  ///
+  /// In en, this message translates to:
+  /// **'Optional for the banks above.'**
+  String get impHelpBranch;
+
+  /// No description provided for @impHelpAccountType.
+  ///
+  /// In en, this message translates to:
+  /// **'Savings, current or transmission. Blank means savings.'**
+  String get impHelpAccountType;
+
+  /// No description provided for @impExampleJob.
+  ///
+  /// In en, this message translates to:
+  /// **'General worker'**
+  String get impExampleJob;
+
+  /// No description provided for @impTemplateFile.
+  ///
+  /// In en, this message translates to:
+  /// **'Employee import template.xlsx'**
+  String get impTemplateFile;
+
+  /// No description provided for @impRowsToFixFile.
+  ///
+  /// In en, this message translates to:
+  /// **'Employees to fix.csv'**
+  String get impRowsToFixFile;
+
+  /// No description provided for @impPickIntro.
+  ///
+  /// In en, this message translates to:
+  /// **'Add all your employees in one go from a spreadsheet. Each farm is imported on its own: everyone in the file is added to this farm.'**
+  String get impPickIntro;
+
+  /// No description provided for @impPickVipTip.
+  ///
+  /// In en, this message translates to:
+  /// **'From VIP or any other payroll system, export the employee list to Excel (.xlsx) or CSV.'**
+  String get impPickVipTip;
+
+  /// No description provided for @impPickColumnsTip.
+  ///
+  /// In en, this message translates to:
+  /// **'Column names don\'t have to match ours. You can match them on the next screen, or use our template.'**
+  String get impPickColumnsTip;
+
+  /// No description provided for @impPickCheckTip.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing is saved until you\'ve seen every row. People already on this farm are matched by ID number and updated, not added twice.'**
+  String get impPickCheckTip;
+
+  /// No description provided for @impChooseFile.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose file'**
+  String get impChooseFile;
+
+  /// No description provided for @impDownloadTemplate.
+  ///
+  /// In en, this message translates to:
+  /// **'Download template'**
+  String get impDownloadTemplate;
+
+  /// No description provided for @impFileSummary.
+  ///
+  /// In en, this message translates to:
+  /// **'{file} · {count, plural, =1{1 row} other{{count} rows}}'**
+  String impFileSummary(String file, int count);
+
+  /// No description provided for @impNeedColumns.
+  ///
+  /// In en, this message translates to:
+  /// **'Match at least a name column and an ID number column to continue (open \"Match columns\" above).'**
+  String get impNeedColumns;
+
+  /// No description provided for @impNoProblems.
+  ///
+  /// In en, this message translates to:
+  /// **'No problems found.'**
+  String get impNoProblems;
+
+  /// No description provided for @impColumnLetter.
+  ///
+  /// In en, this message translates to:
+  /// **'Column {letter}'**
+  String impColumnLetter(String letter);
+
+  /// No description provided for @impMatchColumns.
+  ///
+  /// In en, this message translates to:
+  /// **'Match columns'**
+  String get impMatchColumns;
+
+  /// No description provided for @impMatchedCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{matched} of {total} fields matched'**
+  String impMatchedCount(int matched, int total);
+
+  /// No description provided for @impHeaderRow.
+  ///
+  /// In en, this message translates to:
+  /// **'Column names are in:'**
+  String get impHeaderRow;
+
+  /// No description provided for @impRowN.
+  ///
+  /// In en, this message translates to:
+  /// **'Row {row}: {preview}'**
+  String impRowN(int row, String preview);
+
+  /// No description provided for @impNotInFile.
+  ///
+  /// In en, this message translates to:
+  /// **'— not in file —'**
+  String get impNotInFile;
+
+  /// No description provided for @impDefaultRateLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Some rows have no hourly rate. Use this rate for them (leave blank to skip those rows):'**
+  String get impDefaultRateLabel;
+
+  /// No description provided for @impExistingLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 person is already on this farm (same ID number):} other{{count} people are already on this farm (same ID number):}}'**
+  String impExistingLabel(int count);
+
+  /// No description provided for @impUpdateThem.
+  ///
+  /// In en, this message translates to:
+  /// **'Update their details'**
+  String get impUpdateThem;
+
+  /// No description provided for @impSkipThem.
+  ///
+  /// In en, this message translates to:
+  /// **'Skip them'**
+  String get impSkipThem;
+
+  /// No description provided for @impChipNew.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} new'**
+  String impChipNew(int count);
+
+  /// No description provided for @impChipUpdate.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} to update'**
+  String impChipUpdate(int count);
+
+  /// No description provided for @impChipWarn.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} with warnings'**
+  String impChipWarn(int count);
+
+  /// No description provided for @impChipSkip.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} will be skipped'**
+  String impChipSkip(int count);
+
+  /// No description provided for @impProblemsOnly.
+  ///
+  /// In en, this message translates to:
+  /// **'Only problems'**
+  String get impProblemsOnly;
+
+  /// No description provided for @impUpdatesExisting.
+  ///
+  /// In en, this message translates to:
+  /// **'Updates {name} (already on this farm)'**
+  String impUpdatesExisting(String name);
+
+  /// No description provided for @impSkippedExisting.
+  ///
+  /// In en, this message translates to:
+  /// **'Already on this farm, skipped'**
+  String get impSkippedExisting;
+
+  /// No description provided for @impLine.
+  ///
+  /// In en, this message translates to:
+  /// **'Line {line}'**
+  String impLine(int line);
+
+  /// No description provided for @impImporting.
+  ///
+  /// In en, this message translates to:
+  /// **'Saving {done} of {total}…'**
+  String impImporting(int done, int total);
+
+  /// No description provided for @impDoneTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 employee imported} other{{count} employees imported}}'**
+  String impDoneTitle(int count);
+
+  /// No description provided for @impDoneDetail.
+  ///
+  /// In en, this message translates to:
+  /// **'{added} added, {updated} updated.'**
+  String impDoneDetail(int added, int updated);
+
+  /// No description provided for @impPartialFail.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} employees weren\'t saved because saving failed: {error}. Press \"Try the rest again\". Nobody is saved twice.'**
+  String impPartialFail(int count, String error);
+
+  /// No description provided for @impSkippedNote.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 row was not imported.} other{{count} rows were not imported.}}'**
+  String impSkippedNote(int count);
+
+  /// No description provided for @impFixHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Download the rows with problems, fix them using the Problem column, and import that file again.'**
+  String get impFixHint;
+
+  /// No description provided for @impOtherFile.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose another file'**
+  String get impOtherFile;
+
+  /// No description provided for @impDownloadToFix.
+  ///
+  /// In en, this message translates to:
+  /// **'Download {count} rows to fix'**
+  String impDownloadToFix(int count);
+
+  /// No description provided for @impImportN.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{Import 1 employee} other{Import {count} employees}}'**
+  String impImportN(int count);
+
+  /// No description provided for @impTryRest.
+  ///
+  /// In en, this message translates to:
+  /// **'Try the rest again'**
+  String get impTryRest;
 }
 
 class _AppLocalizationsDelegate
