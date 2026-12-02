@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:cropCompliance/providers/auth_provider.dart';
 import 'package:cropCompliance/theme/theme_constants.dart';
 import 'package:cropCompliance/providers/locale_provider.dart';
+import 'christmas_snow.dart';
 
 class DashboardComplianceCard extends StatelessWidget {
   final AuthProvider authProvider;
@@ -242,6 +243,9 @@ class DashboardComplianceCard extends StatelessWidget {
               ),
             ),
           ),
+
+          // Falling snow over the photo, behind the text, gauge and figures.
+          if (festive) const Positioned.fill(child: ChristmasSnow()),
 
           // Text at top left (nudged clear of the garland in December)
           Positioned(
