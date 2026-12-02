@@ -207,7 +207,9 @@ class DashboardComplianceCard extends StatelessWidget {
         ? authProvider.selectedCompany!.name
         : authProvider.currentUser?.name.split(' ').first ?? context.l10n.userFallbackName;
 
-    return Card(
+    final festive = isChristmasSeason(DateTime.now());
+
+    final card = Card(
       margin: EdgeInsets.zero,
       elevation: 1,
       color: ThemeConstants.cardColors,
@@ -241,10 +243,10 @@ class DashboardComplianceCard extends StatelessWidget {
             ),
           ),
 
-          // Text at top left
+          // Text at top left (nudged clear of the garland in December)
           Positioned(
-            top: 16,
-            left: 16,
+            top: festive ? 24 : 16,
+            left: festive ? 30 : 16,
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
@@ -359,6 +361,38 @@ class DashboardComplianceCard extends StatelessWidget {
           ),
         ],
       ),
+    );
+
+    if (!festive) return card;
+
+    // Garland wrapped round the top-left corner (on the card's border), and
+    // Santa climbing the top-right edge: his hands just over the top of the
+    // card (into the page's 16 px padding), body over the photo's corner.
+    return Stack(
+      clipBehavior: Clip.none,
+      children: [
+        card,
+        const Positioned(
+          top: -12,
+          left: -12,
+          child: IgnorePointer(
+            child: Image(
+              image: AssetImage('assets/images/christmas_corner.webp'),
+              width: 130,
+            ),
+          ),
+        ),
+        const Positioned(
+          top: -9,
+          right: 28,
+          child: IgnorePointer(
+            child: Image(
+              image: AssetImage('assets/images/christmas_santa.webp'),
+              height: 175,
+            ),
+          ),
+        ),
+      ],
     );
   }
 
@@ -520,3 +554,7 @@ class ThickLineSemiCircleGauge extends CustomPainter {
   @override
   bool shouldRepaint(covariant CustomPainter oldDelegate) => true;
 }
+/// The dashboard's Christmas decorations show from 1 December to 6 January
+/// and switch themselves off afterwards — no release needed to remove them.
+bool isChristmasSeason(DateTime now) =>
+    now.month == 12 || (now.month == 1 && now.day <= 6);
